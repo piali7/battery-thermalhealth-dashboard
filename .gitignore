@@ -1,4 +1,21 @@
+# Python
 __pycache__/
 *.pyc
 .pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Pipeline scratch space
 data/staging/
+
+# Tableau Hyper server logs (written when the .hyper extract is built)
+hyperd*.log
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
