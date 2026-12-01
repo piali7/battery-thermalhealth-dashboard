@@ -5,7 +5,9 @@ phase-change-material (PCM) battery cooling → Python ETL → SQL star-schema w
 thermal-health KPI layer → Tableau extracts + web dashboard.** It is built so your own lab
 logs (e.g. a 4×2 or 3×2 module) drop straight into the same pipeline.
 
-![Dashboard preview](docs/dashboard_preview.png)
+**[▶ Open the live interactive dashboard](https://claude.ai/artifact/XRJBTw6g9EdfFtB7omNLnn)**
+
+[![Dashboard preview](docs/dashboard_preview.png)](https://claude.ai/artifact/XRJBTw6g9EdfFtB7omNLnn)
 
 *At 3C discharge, a 10 PPI copper-foam/paraffin composite held a 2×2 18650 module at 44.6 °C instead of 75.9 °C
 without PCM, and cut the cell-to-cell spread from 10.2 °C to 1.2 °C (published values, He et al. 2025). Curves are
@@ -44,7 +46,7 @@ data/raw/lab_logs/       drop your own lab CSVs here (template + column guide in
 data/warehouse/          built SQLite star-schema warehouse (committed so you can browse without running)
 data/exports/tableau/    built Tableau .hyper extract + CSVs
 data/exports/dashboard/  built JSON/CSV feeds for the web dashboard
-dashboard/index.html     interactive web dashboard (runs in Claude's dashboard runtime, reads the feeds above)
+dashboard/index.html     source of the live dashboard linked at the top (reads the feeds above)
 docs/                    methodology, calculation workbook, Tableau guide, preview image
 scripts/make_preview.py  regenerates docs/dashboard_preview.png
 ```
