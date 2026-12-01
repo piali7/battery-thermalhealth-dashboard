@@ -1,6 +1,6 @@
 """Render docs/dashboard_preview.png from the warehouse (run after run_pipeline.py).
 
-    python docs/make_preview.py
+    python scripts/make_preview.py
 """
 import sqlite3
 from pathlib import Path

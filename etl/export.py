@@ -58,7 +58,9 @@ def _write_hyper(frames):
         if pd.api.types.is_float_dtype(s): return SqlType.double()
         return SqlType.text()
 
-    with HyperProcess(Telemetry.DO_NOT_SEND_USAGE_DATA_TO_TABLEAU) as hp:
+    # log_config="" stops Hyper from dropping a large hyperd.log into the working directory
+    with HyperProcess(Telemetry.DO_NOT_SEND_USAGE_DATA_TO_TABLEAU,
+                      parameters={"log_config": ""}) as hp:
         with Connection(hp.endpoint, str(path), CreateMode.CREATE_AND_REPLACE) as conn:
             conn.catalog.create_schema("Extract")
             for name, df in frames.items():
